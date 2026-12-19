@@ -59,6 +59,6 @@
 
 <div align="center">
 
-<sub><b>BLACKHATLK</b> · Crafted with a sharp <code>4px</code> tactical UI theme · <a href="https://github.com/BlackHatLK/BlackNet"><b>Star BlackNet ⭐</b></a> · <a href="https://github.com/BlackHatLK/BlackNet/releases/latest"><b>Download Latest Release ⬇</b></a></sub>
+<sub><b>BLACKHATLK</b> <a href="https://github.com/BlackHatLK/BlackNet"><b>Star BlackNet ⭐</b></a> · <a href="https://github.com/BlackHatLK/BlackNet/releases/latest"><b>Download Latest Release ⬇</b></a></sub>
 
 </div>
